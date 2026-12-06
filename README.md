@@ -1,6 +1,6 @@
-# acCompaniment Soundboard
+# Audio Companiment Soundboard
 
-**acCompaniment** is a professional soundboard application built with Electron, designed for live performance, broadcasting, and advanced audio cue management. It offers robust control over audio playback, extensive customization options, and integration capabilities with Bitfocus Companion.
+**Audio Companiment** is a professional soundboard application built with Electron, designed for live performance, broadcasting, and advanced audio cue management. It offers robust control over audio playback, extensive customization options, and integration capabilities with Bitfocus Companion.
 
 ## Features
 
